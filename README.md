@@ -1,5 +1,9 @@
 # Terraform Provider for Iru (Kandji)
 
+> **Community provider, not an official Iru release.** It is built and maintained
+> independently, and is not affiliated with, endorsed by or supported by Iru
+> (formerly Kandji).
+
 A Terraform provider for [Iru](https://www.iru.com) (formerly Kandji) endpoint
 management: blueprints and their assignments, custom scripts, custom profiles, custom
 and in-house apps, tags, and device assignments, as code, plus lookups of devices and
@@ -161,6 +165,12 @@ To run against a local build, add a `dev_overrides` block to `~/.terraformrc`
 pointing `dmcphearson/iru` at your `$GOPATH/bin`, then run Terraform normally
 (skip `terraform init`).
 
+## Contributing
+
+Pull requests aren't accepted for now, because I don't have the time to review them
+properly. I'm open to working with people on it, though: if you'd like to collaborate,
+open an issue describing what you have in mind before writing any code.
+
 ## License
 
 [MPL-2.0](./LICENSE).
@@ -169,4 +179,4 @@ pointing `dmcphearson/iru` at your `$GOPATH/bin`, then run Terraform normally
 
 Built independently against the public Iru/Kandji REST API and the HashiCorp
 Terraform Plugin Framework. Iru and Kandji are trademarks of their respective owners;
-this provider is not affiliated with or endorsed by Kandji, Inc.
+this provider is not affiliated with or endorsed by Iru (formerly Kandji).

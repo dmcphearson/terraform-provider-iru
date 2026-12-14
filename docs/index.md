@@ -6,6 +6,10 @@ description: |-
 
 # iru Provider
 
+~> **Community provider, not an official Iru release.** It is built and maintained
+independently, and is not affiliated with, endorsed by or supported by Iru (formerly
+Kandji).
+
 Manage Iru (Kandji) endpoint management resources as code. Authenticates to a single tenant with a bearer API token.
 
 ## Example Usage
